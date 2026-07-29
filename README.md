@@ -1,6 +1,6 @@
 # 🌍 Caderno Temático: Tectônica de Placas e Ciclo das Rochas
 
-> **Bootcamp Universia - Fundamentos em PowerBI da DIO** — Projeto Prático: Inteligência Artificial como Ferramenta de Aprendizagem Ativa  
+> **Bootcamp Universia - Primeiros Passos em Power BI da DIO** — Projeto Prático: Inteligência Artificial como Ferramenta de Aprendizagem Ativa  
 > Ferramenta utilizada: [NotebookLM](https://notebooklm.google.com/) (Google)
 
 ---
@@ -185,4 +185,4 @@ Use estes prompts no NotebookLM (ou em qualquer IA) para revisar e aprofundar o 
 
 **Mariana Marques**  
 Professora de Inglês | Geocientista e Mestre em Ciências | Em transição de carreira para a área de tecnologia  
-Projeto desenvolvido para o Bootcamp Universia - Primeiros Passos em PowerBI da DIO — 28/07/2026
+Projeto desenvolvido para o Bootcamp Universia - Primeiros Passos em Power BI da DIO — 28/07/2026
